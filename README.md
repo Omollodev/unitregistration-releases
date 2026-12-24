@@ -2,7 +2,7 @@
 
 Download page for the Unit Registration app, used for unit registration at Zetech University.
 
-**No version has been published yet.** When one is, this link will download the newest:
+This link downloads the newest version:
 
 https://github.com/Omollodev/unitregistration-releases/releases/latest/download/unitregistration.apk
 
